@@ -3,9 +3,11 @@
 [ext_resource type="Script" uid="uid://bevgdi6fr01na" path="res://scripts/kill_zone.gd" id="1_kebdr"]
 
 [node name="KillZone" type="Area2D" unique_id=1569685652]
+collision_mask = 2
 script = ExtResource("1_kebdr")
 
 [node name="Timer" type="Timer" parent="." unique_id=2076118126]
+wait_time = 0.262
 one_shot = true
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
